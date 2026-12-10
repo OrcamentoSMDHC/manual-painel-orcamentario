@@ -1,0 +1,42 @@
+# Apresentação {.unnumbered}
+
+Este manual explica, passo a passo, como usar o **Painel de Execução Orçamentária** da Secretaria Municipal de Direitos Humanos e Cidadania (SMDHC) e dos fundos vinculados: FAASP, FUMCAD, FMID e FUMCAF.
+
+O painel reúne, em um só lugar, o orçamento, os empenhos e os contratos. Com ele é possível:
+
+- acompanhar quanto foi orçado, empenhado, liquidado e pago, por órgão, política pública e projeto/atividade;
+- consultar um processo SEI ou um fornecedor e ver o que já foi executado;
+- acompanhar as emendas parlamentares ao orçamento e as emendas recebidas;
+- manter o cadastro de contratos, com vigências, reajustes e aditamentos;
+- montar relatórios e exportá-los em PDF, planilha ou JSON;
+- fazer perguntas em linguagem comum ao assistente **Pergunte ao painel**.
+
+## Para quem é este manual
+
+Para as equipes das coordenações e da assessoria orçamentária que consultam e atualizam as informações do painel. Não é preciso conhecimento técnico. Termos orçamentários como *dotação*, *empenho* e *projeto/atividade* estão explicados no [Glossário](09-glossario.qmd).
+
+## Como o manual está organizado
+
+| Capítulo | O que você encontra |
+|---|---|
+| [Primeiros passos](01-primeiros-passos.qmd) | Cabeçalho, menu, faixas de aviso e o botão do assistente |
+| [Visão Orçamentária](02-visao-orcamentaria.qmd) | A tela principal: filtros, cartões, tabelas e exportação |
+| [Consultas](03-consultas.qmd) | Busca por processo SEI e por fornecedor |
+| [Emendas](04-emendas.qmd) | Emendas ao orçamento e emendas recebidas |
+| [Cadastro de Contratos](05-contratos.qmd) | Contratos, vigências, vencimentos e reajustes |
+| [Relatórios](06-relatorios.qmd) | Relatórios personalizados e exportações |
+| [Pergunte ao painel](07-assistente.qmd) | O assistente de perguntas e respostas |
+| [Dados e atualização](08-dados-e-atualizacao.qmd) | De onde vêm os números e quando são atualizados |
+| [Glossário](09-glossario.qmd) | Significado dos termos e das siglas |
+
+::: {.callout-important}
+## Sobre as imagens deste manual
+
+As capturas de tela foram feitas no painel em **10/12/2026** e **tratadas para proteger dados pessoais** (LGPD). Nomes de empresas, de pessoas e de parlamentares aparecem como "Empresa Exemplo" e "Parlamentar"; números de processo SEI, CNPJ e CPF aparecem com valores fictícios; descrições de objetos de contratos foram substituídas por um texto genérico. Os valores orçamentários agregados (por órgão, política e projeto/atividade) são mantidos como estavam e são os mesmos que o painel exibe.
+
+Como os números mudam todos os dias, os valores que você vê no painel serão diferentes dos das imagens.
+:::
+
+## Versão
+
+Versão 1.0, referente ao painel em dezembro de 2026. O manual é atualizado quando o painel ganha novas funções.

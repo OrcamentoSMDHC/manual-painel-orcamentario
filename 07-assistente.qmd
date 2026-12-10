@@ -1,0 +1,111 @@
+# Pergunte ao painel
+
+O **Pergunte ao painel** é um assistente de perguntas e respostas. Em vez de navegar pelos menus e filtros, você escreve a pergunta em linguagem comum e o assistente consulta as informações do painel e responde.
+
+::: {.callout-warning}
+## Versão de teste
+O assistente está em fase de teste. Ele ajuda a chegar rápido a um número, mas **confira os valores importantes na tela** antes de usá-los em documentos oficiais. Sempre que possível, a resposta informa de onde veio o número e a data da extração.
+:::
+
+## Como abrir
+
+![O botão Pergunte ao painel, no canto inferior direito.](imagens/23-assistente-botao.png){#fig-ass-botao}
+
+Em qualquer tela, clique no botão **Pergunte ao painel** (@fig-ass-botao). Um pontinho verde no botão indica que há uma conversa salva.
+
+![O painel do assistente aberto.](imagens/24-assistente-aberto.png){#fig-ass-aberto}
+
+O painel abre à direita (@fig-ass-aberto). Quando a conversa está vazia, ele mostra **exemplos de perguntas** que podem ser clicados. Para escrever a sua, use o campo "Digite sua pergunta…" e pressione **Enter** (para pular de linha, use **Shift + Enter**) ou clique no botão de enviar.
+
+## Como a resposta aparece
+
+![Resposta do assistente, com os botões de copiar e de avaliar.](imagens/25-assistente-resposta.png){#fig-ass-resposta}
+
+Cada resposta (@fig-ass-resposta) traz:
+
+- o **texto da resposta**, com os valores em reais;
+- a linha **Consultou:**, que diz quais informações foram usadas (cadastro de contratos, empenhos, execução orçamentária ou dotações);
+- os botões de **copiar**, de **resposta útil** (polegar para cima) e de **resposta não ajudou** (polegar para baixo).
+
+### Copiar
+
+O ícone de copiar aparece sob cada pergunta e cada resposta. No topo do painel há também **Copiar toda a conversa**. Depois de copiar, o ícone muda para um sinal de "ok" por alguns segundos.
+
+### Avaliar
+
+Use o polegar para cima quando a resposta ajudou e o polegar para baixo quando não ajudou. Só o voto é registrado (veja *Privacidade*, abaixo). Cada resposta recebe uma avaliação.
+
+## O que você pode perguntar
+
+O assistente consulta quatro tipos de informação.
+
+### Contratos
+
+Para saber o valor de um contrato e quanto já foi executado nele. Procure pelo nome do fornecedor, pelo número do contrato, pelo número do processo SEI ou pelo CNPJ.
+
+- *"Qual o valor do contrato do fornecedor tal e quanto já foi empenhado?"*
+- *"Qual o contrato do processo 6074.2023/0003012-5?"*
+
+A resposta informa o valor anual assinado do cadastro, a previsão do ano e o total empenhado, liquidado e pago para o mesmo processo e fornecedor. Se o contrato não tem empenho no ano, o assistente diz isso.
+
+### Empenhos
+
+Para somar ou listar empenhos por fornecedor, processo, coordenação, tipo de despesa, órgão ou assunto.
+
+- *"Quanto a CPM empenhou em 2026?"*
+- *"Quais empenhos o processo 6074.2023/0003012-5 tem?"*
+- *"Quanto foi empenhado em material de consumo?"*
+
+Os filtros podem ser combinados. A resposta traz os totais e os maiores empenhos.
+
+### Execução orçamentária
+
+Para o orçamento e a execução de um projeto/atividade (PA), de um tipo de despesa ou de um órgão: inicial, atualizado, congelado, liberado, empenhado, liquidado, pago e saldo.
+
+- *"Qual a dotação atualizada e o empenhado do PA 4329?"*
+- *"Qual o saldo de dotação da FAASP?"*
+
+### Número completo da dotação
+
+Para obter a **numeração completa** de uma dotação (órgão, unidade, função, subfunção, programa, projeto/atividade, elemento, fonte e demais códigos), com o valor atualizado, o empenhado e o saldo.
+
+- *"Qual a dotação de material de consumo da coordenação de mulheres?"*
+- *"Qual a dotação de pessoa jurídica de população em situação de rua?"*
+
+Um exemplo de resposta: `34.10.14.422.4025.2053.33903000.00.1.500.9001` (Casa da Mulher Brasileira, material de consumo). Se houver muitas dotações, o assistente lista as principais e informa o total.
+
+::: {.callout-tip}
+## Dicas para boas respostas
+- **Seja específico.** Cite a coordenação, o PA, o número do processo ou o nome do fornecedor.
+- **Uma pergunta por vez.** Perguntas muito longas ou com vários assuntos podem não ser respondidas. Divida-as.
+- **Use as siglas do painel:** CPM, CPPI, CPCA, CT, CPPSR, CPLGBTI, CPJ, CPIR, COPIND, SESANA e as demais.
+- **Se houver dois contratos parecidos,** o assistente lista as opções e pergunta qual você quer. Responda com o nome ou o número.
+:::
+
+## Minimizar, fechar e recomeçar
+
+Os botões no topo do painel (@fig-ass-resposta) controlam a janela:
+
+- **Minimizar (−):** o painel vira uma barrinha no canto da tela. Um toque reabre.
+- **Fechar (×):** volta ao botão redondo. A conversa continua salva.
+- **Nova conversa (lixeira):** apaga a conversa salva, depois de uma confirmação.
+
+![O assistente minimizado.](imagens/26-assistente-minimizado.png){#fig-ass-min}
+
+Minimizado (@fig-ass-min), o assistente fica como uma barra com o nome e uma seta, que também pode ser **arrastada** para outro ponto da tela.
+
+A conversa fica salva **no seu navegador**: se você recarregar a página ou voltar amanhã, as últimas mensagens continuam lá.
+
+## Limites
+
+- **Só o exercício atual.** O assistente não consulta anos anteriores nem informações que não estejam nas bases do painel. Nesses casos, ele diz que não tem o dado.
+- **Pergunta muito complexa.** Se a pergunta exigir muitas consultas, o assistente pede para dividi-la.
+- **Limite de uso.** Há um limite de perguntas por período para todos os usuários juntos. Se ele for atingido, aparece a mensagem "Muitas perguntas em pouco tempo". Aguarde alguns minutos.
+- **Serviço de IA indisponível.** Se o serviço estiver com alta demanda ou tiver atingido o limite diário, o assistente avisa. Tente de novo mais tarde ou use as telas do painel.
+- **Os números vêm das mesmas bases das telas.** A execução usa a extração mais recente da Prefeitura (veja a data na resposta). Se a faixa de aviso do painel indica que a extração está atrasada, o assistente também usa a data atrasada.
+
+## Privacidade
+
+- As perguntas são enviadas a um serviço de inteligência artificial externo, junto com os resultados das consultas necessários para responder. **Não digite dados pessoais** (como CPF) nas perguntas.
+- A **avaliação** (polegar para cima ou para baixo) registra apenas o voto, a data e o tipo de informação consultada. **A pergunta e a resposta não são gravadas.**
+- A conversa fica salva somente no seu navegador. Use **Nova conversa** para apagá-la, principalmente em computadores compartilhados.

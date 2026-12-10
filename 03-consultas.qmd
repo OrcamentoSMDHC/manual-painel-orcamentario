@@ -1,0 +1,58 @@
+# Consultas
+
+O menu **Consulta** reúne duas buscas: por **processo SEI** e por **fornecedor**.
+
+## Consulta Processo SEI
+
+Use quando você tem o número de um processo e quer saber o que foi empenhado, liquidado e pago nele.
+
+![Tela de consulta de processos SEI.](imagens/10-consulta-processo-vazia.png){#fig-proc-vazia}
+
+1. Clique em **Consulta** e escolha **Consulta Processo SEI** (@fig-proc-vazia).
+2. Digite o número no campo "Digite o nº do processo…". Também é possível buscar pelo nome do credor.
+3. A lista de resultados aparece logo abaixo. Cada item mostra o número do processo, o credor, o contrato e a quantidade de empenhos.
+
+![Resultado da busca por processo.](imagens/11-consulta-processo-resultado.png){#fig-proc-resultado}
+
+4. Clique em um resultado (@fig-proc-resultado) para abrir os detalhes.
+
+![Detalhes de um processo SEI.](imagens/11b-consulta-processo-detalhe.png){#fig-proc-detalhe}
+
+Nos detalhes (@fig-proc-detalhe) você vê:
+
+- o **número do processo**, com o botão **Copiar** para levá-lo a outro sistema;
+- o **fornecedor/credor**, a **vigência** do contrato e as coordenações envolvidas;
+- o **objeto** do processo, com a opção de ler o texto completo;
+- os **projetos/atividades**, **elementos de despesa** e **políticas públicas** relacionados;
+- a **execução financeira consolidada**: Total Empenhado, Total Liquidado, Parcialmente Anulado, Total Pago e Saldo a Pagar;
+- a lista de **notas de empenho** do processo. Empenhos anulados são identificados.
+
+Se o processo não tem contrato formal cadastrado, o painel avisa que a despesa foi executada diretamente por nota de empenho.
+
+::: {.callout-tip}
+Para limpar a busca, use **Limpar busca** ou **Limpar consulta**. **Expandir** e **Recolher** abrem e fecham os detalhes de todos os processos da lista.
+:::
+
+## Consulta Fornecedores
+
+Use quando você quer ver tudo o que uma empresa ou credor recebeu, ou quais fornecedores atendem a um tipo de despesa.
+
+![Tela de consulta de fornecedores.](imagens/12-fornecedores-vazia.png){#fig-forn-vazia}
+
+Na tela (@fig-forn-vazia) há três formas de filtrar, que podem ser combinadas:
+
+- **Busca:** digite parte do nome do fornecedor, um código de dotação (como 33503900) ou um tipo de despesa (como "Material").
+- **Filtrar por órgão:** os botões mostram quantos fornecedores cada órgão tem. Todos os órgãos aparecem selecionados no início.
+- **Filtrar fornecedores por tipo de despesa (elemento):** atalhos como *339039 PJ · Serv. Terceiros*, *335039 MROSC / Termos Colaboração*, *339030 Material de Consumo* e outros. Por padrão, a opção **Apenas empresas pagas nesta classificação (pago > 0)** fica marcada. **Limpar filtro de despesa** remove a escolha.
+
+![Filtro por tipo de despesa aplicado.](imagens/13-fornecedores-filtrado.png){#fig-forn-filtrado}
+
+Depois de escolher um tipo de despesa (@fig-forn-filtrado), o painel indica quantos fornecedores foram encontrados. Para ver a lista, clique em **Explorar lista**.
+
+![Lista de fornecedores encontrados.](imagens/13b-fornecedores-lista.png){#fig-forn-lista}
+
+Cada cartão da lista (@fig-forn-lista) mostra o órgão, a quantidade de empenhos, o contrato, o processo SEI, o objeto e os projetos/atividades em que o fornecedor aparece, além dos valores empenhado, liquidado e pago. Ao clicar em **Isolar** ou **Ver somente este fornecedor**, a Visão Orçamentária passa a mostrar só os números daquele credor.
+
+::: {.callout-note}
+Um mesmo fornecedor pode aparecer mais de uma vez se tiver contratos em processos diferentes. O cartão **Total recebido pela empresa** soma todos os empenhos do credor.
+:::

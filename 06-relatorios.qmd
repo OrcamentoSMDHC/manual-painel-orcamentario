@@ -1,0 +1,75 @@
+# Relatórios
+
+A área **Relatórios** permite montar um relatório do jeito que você precisa: escolher o que entra, como agrupar, quais valores mostrar e em que formato baixar. Há dois relatórios:
+
+| Relatório | Para que serve |
+|---|---|
+| **Execução Orçamentária** | Orçamento e execução por órgão, coordenação, política pública ou projeto/atividade |
+| **Fornecedores** | Empenhos, liquidações e pagamentos por credor, órgão, política ou tipo de despesa |
+
+Em ambos, a tela é dividida em três etapas: **1. Filtros**, **2. Estrutura e colunas** e a **Prévia do relatório**. A exportação fica em uma barra flutuante.
+
+## Relatório de Execução Orçamentária
+
+![Filtros e estrutura do relatório de execução.](imagens/19-relatorio-execucao.png){#fig-rel-exec}
+
+### 1. Filtros do relatório
+
+Na primeira parte (@fig-rel-exec) você escolhe, com botões que podem ser combinados:
+
+- **Órgãos**
+- **Coordenações**, como CPM, CPPI, CPCA e outras
+- **Políticas públicas (temáticas)**
+- **Ano de exercício**
+
+Cada grupo tem um botão **Todos** (ou **Todas**) que remove o filtro.
+
+### 2. Estrutura e colunas
+
+**Agrupar por.** Define a organização do relatório. Mais de uma opção pode ser combinada, e a ordem em que você clica define a hierarquia (por exemplo, órgão e depois política):
+
+- **Por órgão**
+- **Por coordenação**
+- **Por política pública (temática)**
+- **Por tipo (regular / emendas)**
+- **Por projeto/atividade**
+- **Detalhado (por rubrica)**
+
+**Campos de valores a exibir.** Escolha as colunas: Orçamento inicial, Orçamento atualizado, Congelado no ano, Liberado no ano, Congelado hoje, Empenhado, Liquidado, Pago, Saldo de dotação, % Empenhado s/ inicial e % Empenhado s/ atualizado. Selecione ao menos um campo de valor.
+
+### Prévia do relatório
+
+![Prévia do relatório em tabela.](imagens/20-relatorio-previa.png){#fig-rel-previa}
+
+A prévia (@fig-rel-previa) mostra como o relatório vai ficar. Os botões **Tabela**, **Barras** e **Pizza** trocam a forma de ver os dados. Na tabela, **Expandir todos** e **Recolher todos** abrem e fecham os grupos.
+
+![Prévia em gráfico de barras.](imagens/21-relatorio-barras.png){#fig-rel-barras}
+
+No gráfico de barras (@fig-rel-barras) aparecem os 15 primeiros grupos, enquanto o arquivo exportado traz todos. No gráfico de pizza você escolhe um campo de cada vez em **Campo da pizza**.
+
+### Exportar
+
+A barra flutuante **Exportar**, no canto inferior direito (@fig-rel-previa), tem quatro botões coloridos: **PDF**, **XLS**, **CSV** e **JSON**. Para mover a barra, arraste pelo pegador à esquerda.
+
+::: {.callout-tip}
+## Gráfico no PDF
+Se você escolher **Barras** ou **Pizza** na prévia antes de exportar, o PDF inclui o gráfico em uma página adicional. CSV, XLS e JSON levam apenas os dados.
+:::
+
+## Relatório de Fornecedores
+
+![Relatório de fornecedores: filtros e estrutura.](imagens/22-relatorio-fornecedores.png){#fig-rel-forn}
+
+O relatório de fornecedores (@fig-rel-forn) segue o mesmo desenho:
+
+- **Buscar fornecedor / objeto / processo:** digite parte do nome, do objeto ou do número do processo.
+- **Órgãos**, **Políticas públicas** e **Tipos de despesa (elemento)**, com botões de seleção.
+- **Agrupar por:** Por fornecedor, Por órgão, Por coordenação, Por política pública ou Por tipo de despesa.
+- **Campos a exibir:** Empenhado, Liquidado, Pago, Saldo de empenho, A liquidar, A pagar, Qtd. empenhos e Empenhos anulados.
+
+A prévia e a exportação funcionam como no relatório de execução, e a última linha traz o **Total**.
+
+::: {.callout-important}
+## Relatórios com nomes de fornecedores
+O relatório de fornecedores traz nomes de empresas e de pessoas físicas contratadas. Ao compartilhar o arquivo, lembre-se de que ele contém dados pessoais.
+:::

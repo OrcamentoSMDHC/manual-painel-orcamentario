@@ -1,0 +1,66 @@
+# Dados e atualização
+
+Este capítulo explica de onde vêm os números do painel, quando são atualizados e o que significam os avisos que aparecem na tela. Entender isso ajuda a saber se o que você está vendo está em dia.
+
+## De onde vêm os dados
+
+| Informação | Origem | Como chega ao painel |
+|---|---|---|
+| **Dotação e execução** (orçamento inicial e atualizado, congelado, liberado, empenhado, liquidado, pago, saldo) | Planilha de execução orçamentária publicada pela Prefeitura de São Paulo | Atualização automática, duas vezes ao dia |
+| **Empenhos** (nota, processo, fornecedor, valores) | Sistema de Orçamento e Finanças (SOF) da Prefeitura, pela interface oficial de consulta | Atualização automática, duas vezes ao dia |
+| **Contratos** (vigência, valores, reajustes, aditamentos) | Cadastro mantido pelas equipes no próprio painel | Digitação no **Cadastro de Contratos**, importação de planilha ou leitura de PDF |
+| **Fechamentos mensais** | Cópia da execução no último dia de cada mês | Gravados automaticamente na virada do mês |
+
+A atualização automática roda todos os dias, por volta das **12h** e das **15h**. O painel se atualiza sozinho, sem que ninguém precise importar planilhas.
+
+::: {.callout-note}
+## Por que a execução e os empenhos podem ter datas diferentes
+Os empenhos vêm do SOF e costumam estar atualizados até o dia. A planilha de execução é publicada pela Prefeitura em outro ritmo e às vezes fica alguns dias sem mudar. Por isso é comum ver, por exemplo, a execução com extração de uma data e os empenhos com data mais recente. As datas aparecem no cabeçalho de cada tela.
+:::
+
+## As datas no cabeçalho
+
+No topo de cada tela, os selos informam a origem e a data de atualização:
+
+- **Dotação: …** informa de onde vem a execução e quando a base foi atualizada pela última vez.
+- **Empenhos: …** informa o mesmo para os empenhos.
+- **Extração: dd/mm/aaaa** é a data em que a Prefeitura gerou a planilha de execução. É esta data que determina se a execução está atrasada.
+
+## Faixas de aviso
+
+O painel compara a data da extração com o dia de hoje e com o resultado da última atualização automática.
+
+| Situação | Faixa | O que significa |
+|---|---|---|
+| Tudo em dia | Nenhuma | A extração tem até 2 dias |
+| A atualização automática funciona, mas a Prefeitura não publicou dados novos (até 7 dias) | **Azul**: "Execução sem extração nova da PMSP" | Nada está errado no painel. Dotação, congelado e liberado são da extração indicada |
+| A Prefeitura está sem publicar há mais de 7 dias | **Amarela**: "PMSP sem extração nova há vários dias" | O painel está funcionando, mas os dados de execução estão velhos |
+| A última atualização automática falhou, ou não rodou nos últimos dias | **Amarela**: "Atualização automática da base com problema" | Pode haver um problema técnico. Avise a assessoria orçamentária |
+
+![Faixa amarela de aviso, com o botão Entendi.](imagens/01-visao-topo.png){#fig-faixa}
+
+Na situação da @fig-faixa, o painel verificou os dados no mesmo dia, mas a Prefeitura ainda não havia publicado uma extração nova, e os empenhos estão atualizados até a data indicada. O botão **Entendi** fecha o aviso no seu navegador. Ele reaparece quando uma nova extração chegar e ficar velha de novo.
+
+::: {.callout-tip}
+## O que fazer quando a faixa aparece
+- **Azul ou amarela com "PMSP sem extração nova":** não é preciso fazer nada. Consulte os valores sabendo que a execução está na data indicada, e use os empenhos para o acompanhamento mais recente.
+- **Amarela com "problema":** avise a assessoria orçamentária. Enquanto isso, a base pode ser atualizada manualmente pelo botão **Importar Excel**, no fim da Visão Orçamentária.
+:::
+
+## Atualização manual por planilha
+
+Se a atualização automática não estiver funcionando, quem tem a planilha mais recente pode importá-la:
+
+1. Na **Visão Orçamentária**, role até o fim da página e clique em **Importar Excel (.xlsx)**.
+2. Selecione o arquivo (ou arraste-o para a área indicada). O painel lê a planilha e mostra uma **pré-visualização** da execução, dos empenhos ou dos contratos.
+3. Confira os totais e clique em **Salvar e Atualizar Painel**.
+
+Os valores passam a valer imediatamente, inclusive nos relatórios em PDF.
+
+## Fechamentos mensais
+
+Na virada de cada mês, o painel guarda uma "fotografia" da execução. Ela alimenta o filtro **Mês da Execução do Exercício** da Visão Orçamentária (veja o [capítulo 2](02-visao-orcamentaria.qmd)). Se um mês não foi gravado, o botão dele aparece apagado, e não é possível reconstituí-lo depois.
+
+## Quem cuida dos dados
+
+A assessoria orçamentária da SMDHC acompanha a atualização automática e corrige problemas. Dúvidas sobre os números devem ser levadas a ela, com a tela, o filtro usado e a data da extração.

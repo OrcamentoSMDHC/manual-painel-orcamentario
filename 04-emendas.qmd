@@ -1,0 +1,40 @@
+# Emendas
+
+O menu **Emendas** trata de dois assuntos diferentes, que é importante não confundir:
+
+| Tela | O que é |
+|---|---|
+| **Emendas ao Orçamento** | Emendas parlamentares que entraram na lei orçamentária como projetos/atividades. Os códigos de PA começam com **9** (9xxx). |
+| **Emendas Recebidas** | Recursos de emendas parlamentares efetivamente recebidos e executados, agrupados por parlamentar autor. |
+
+## Emendas ao Orçamento
+
+![Emendas ao orçamento: consolidado e lista por órgão.](imagens/14-emendas-orcamento.png){#fig-emendas-orc}
+
+Na tela **Emendas ao Orçamento** (@fig-emendas-orc):
+
+1. Escolha o **Ano de Exercício**. Por padrão aparece o ano corrente. Mais de um ano pode ser marcado, e **Todos** mostra todos.
+2. O quadro **Consolidado** traz o orçamento inicial, o orçamento atualizado, o empenhado, o liquidado, o pago e o saldo disponível, além da quantidade de emendas.
+3. Logo abaixo, a lista é separada por órgão. Cada linha mostra o código da emenda (PA), a descrição do projeto, a política pública, o valor atualizado, o empenhado, o pago e o percentual empenhado.
+
+::: {.callout-note}
+Algumas emendas aparecem com valores zerados ou muito pequenos. Isso quer dizer que a dotação existe no orçamento, mas ainda não tem valor atualizado ou empenhado.
+:::
+
+## Emendas Recebidas
+
+![Emendas recebidas: filtros por partido e por parlamentar, e consolidado do ano.](imagens/15-emendas-recebidas.png){#fig-emendas-rec}
+
+Na tela **Emendas Recebidas** (@fig-emendas-rec):
+
+1. Escolha o **Ano de Exercício** no topo.
+2. Use **Filtrar por partido** para ver apenas as emendas dos parlamentares de um partido. **Todos os partidos** remove o filtro.
+3. Use **Filtrar por vereador(a)** para escolher um ou mais parlamentares. Cada botão mostra o partido ao lado do nome.
+4. O quadro **Consolidado** mostra o orçamento atualizado, o empenhado, o liquidado e o pago das emendas selecionadas, a quantidade de parlamentares e emendas, o percentual pago sobre o empenhado e a divisão por órgão.
+5. Mais abaixo, a seção **Detalhamento por parlamentar autor** detalha os valores de cada parlamentar.
+
+::: {.callout-tip}
+Para ver os empenhos de um beneficiário ou fornecedor, use a tela [Consulta Fornecedores](03-consultas.qmd).
+:::
+
+Na Visão Orçamentária (@fig-parametros), os blocos **Emendas Parlamentares** e **Emendas Recebidas** trazem um resumo dessas duas telas e permitem filtrar a tabela principal só por elas.

@@ -1,0 +1,100 @@
+# Glossário
+
+## Termos orçamentários
+
+**Dotação orçamentária.** Valor autorizado na lei orçamentária para uma finalidade específica. É identificada por um código numérico composto, por exemplo:
+
+`34.10.14.422.4025.4329.33903900.00.1.500.9001`
+
+Cada parte do código tem um significado, da esquerda para a direita:
+
+| Parte | Exemplo | O que identifica |
+|---|---|---|
+| Órgão | 34 | Secretaria (34 = SMDHC) |
+| Unidade | 10 | Unidade orçamentária dentro do órgão |
+| Função | 14 | Área de atuação (14 = Direitos da Cidadania) |
+| Subfunção | 422 | Detalhamento da função |
+| Programa | 4025 | Programa de governo |
+| Projeto/Atividade | 4329 | A ação orçamentária (veja abaixo) |
+| Elemento de despesa | 33903900 | Tipo de gasto (veja abaixo) |
+| Demais códigos | 00.1.500.9001 | Origem, destino e vinculação do recurso |
+
+**Projeto/Atividade (PA).** Ação orçamentária de quatro dígitos. *Atividades* são ações contínuas (como manter um equipamento) e *projetos* têm começo e fim. Os PAs iniciados em **9** (9xxx) são **emendas ao orçamento**.
+
+**Elemento de despesa.** Classifica o tipo de gasto. Exemplos usados no painel: *339030* material de consumo, *339039* serviços de terceiros de pessoa jurídica, *335039* contratação de entidades sem fins lucrativos, *339036* serviços de pessoa física, *319011* vencimentos e vantagens fixas (folha de pagamento).
+
+**Orçamento inicial.** Valor aprovado na lei orçamentária no início do exercício.
+
+**Orçamento atualizado.** Orçamento inicial somado às suplementações e subtraídas as reduções feitas durante o ano.
+
+**Suplementação e redução.** Aumento ou diminuição da dotação durante o exercício.
+
+**Congelamento (bloqueio).** Parte da dotação que fica reservada e não pode ser usada até ser liberada. O painel mostra *Congelado no ano*, *Liberado no ano* e *Congelado hoje* (a diferença).
+
+**Empenho.** Reserva do valor para uma despesa contratada. É o primeiro estágio da despesa e é registrado em uma **nota de empenho**. Um empenho pode ser **anulado** total ou parcialmente.
+
+**Liquidação.** Reconhecimento de que o serviço foi prestado ou o bem entregue. Vem depois do empenho.
+
+**Pagamento.** Saída efetiva do dinheiro. Vem depois da liquidação.
+
+**Saldo de dotação.** Quanto ainda pode ser usado: a dotação atualizada menos o que já foi comprometido.
+
+**Execução orçamentária.** O conjunto dos estágios da despesa (empenho, liquidação e pagamento) em relação ao orçamento.
+
+**Exercício.** O ano a que o orçamento se refere.
+
+**Restos a pagar.** Despesas empenhadas em um ano e pagas em anos seguintes. Aparecem no painel como valores de exercícios anteriores.
+
+## Termos do painel
+
+**Política pública (temática).** Agrupa projetos/atividades que tratam do mesmo assunto, como *Mulheres*, *Juventude* ou *População em Situação de Rua*, para consolidar os números em uma só linha.
+
+**Emenda ao orçamento.** Emenda parlamentar que entrou na lei orçamentária como projeto/atividade de código 9xxx.
+
+**Emenda recebida.** Recurso de emenda parlamentar efetivamente recebido, identificado pela vinculação do recurso nos empenhos, e agrupado por parlamentar autor.
+
+**Pesquisa isolada.** Modo em que a tela inteira passa a mostrar só um projeto, uma política ou um fornecedor.
+
+**Fotografia de fechamento.** Cópia da execução gravada na virada do mês, usada no filtro de mês.
+
+**Processo SEI.** Processo administrativo eletrônico, identificado por um número como 6074.2026/0000000-0 (os números das imagens deste manual são fictícios).
+
+**Extração.** Data em que a Prefeitura gerou a planilha de execução que alimenta o painel.
+
+## Siglas de órgãos e fundos
+
+| Sigla | Significado |
+|---|---|
+| **SMDHC** | Secretaria Municipal de Direitos Humanos e Cidadania |
+| **FMID** | Fundo Municipal do Idoso |
+| **FUMCAD** | Fundo Municipal dos Direitos da Criança e do Adolescente |
+| **FAASP** | Fundo vinculado à SMDHC, ligado à segurança alimentar e nutricional |
+| **FUMCAF** | Fundo vinculado à SMDHC (unidade 34.20), usado no painel para emendas |
+| **SOF** | Sistema de Orçamento e Finanças da Prefeitura |
+| **PMSP** | Prefeitura do Município de São Paulo |
+
+## Siglas das coordenações
+
+| Sigla | Área |
+|---|---|
+| **CPM** | Políticas para as Mulheres |
+| **CMB** | Casa da Mulher Brasileira |
+| **CPPI** | Pessoa Idosa |
+| **CPCA** | Criança e Adolescente |
+| **CT** | Conselho Tutelar |
+| **CPPSR** | População em Situação de Rua |
+| **CPLGBTI** | População LGBTI |
+| **CPJ** | Juventude |
+| **CPIR** | Igualdade Racial |
+| **COPIND** | Povos Indígenas |
+| **SESANA** | Segurança Alimentar e Nutricional |
+| **ODH** | Ouvidoria de Direitos Humanos |
+| **EDH** | Educação em Direitos Humanos |
+| **CPDDH** | Direitos Humanos e Cidadania |
+| **CPIPTD** | Imigrantes e Promoção do Trabalho Decente |
+| **DTIC** | Tecnologia |
+| **ADM** | Administração |
+
+::: {.callout-note}
+Se a sigla de uma coordenação mudar de nome ou se uma área nova for criada, a lista no painel é atualizada antes deste glossário. Em caso de dúvida, vale o que está na tela.
+:::

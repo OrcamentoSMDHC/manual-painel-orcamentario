@@ -1,0 +1,123 @@
+# Visão Orçamentária
+
+A **Visão Orçamentária** é a tela inicial do painel. Ela mostra o orçamento da SMDHC e dos fundos vinculados e permite recortar os números por órgão, ano, mês, política pública e projeto/atividade. Tudo o que você escolher nos filtros muda os cartões, as tabelas e os relatórios exportados.
+
+## Filtros
+
+![Filtros de órgão, ano e mês.](imagens/02-visao-filtros.png){#fig-filtros}
+
+Os filtros (@fig-filtros) são botões em forma de pílula. Clique para ligar e clique de novo para desligar.
+
+**Órgãos.** Escolha um ou vários: FAASP, FMID, FUMCAD, FUMCAF e SMDHC. O botão **Todos** desliga o filtro e mostra todos os órgãos juntos.
+
+**Ano Exercício.** Escolha de 2020 a 2026. Mais de um ano pode ser marcado. Anos sem dados aparecem com borda tracejada e "(0)", e a dica ao passar o mouse diz que não há registros daquele exercício. **Limpar ano** remove a escolha.
+
+**Mês da Execução do Exercício.** Mostra a "fotografia" do orçamento no fechamento de um mês. Só um mês pode ser escolhido por vez, porque somar fechamentos acumulados duplicaria os valores. Os meses sem fotografia gravada ficam apagados.
+
+Ao escolher um mês aparece uma faixa azul com duas opções:
+
+- **Posição acumulada:** o total do exercício até o fim do mês.
+- **Movimento do mês:** só o que mudou em relação ao fechamento do mês anterior. Fica desativado quando o fechamento anterior ainda não foi gravado.
+
+::: {.callout-note}
+Os anos anteriores e a lista de empenhos sempre mostram a posição mais recente, mesmo quando um mês está escolhido.
+:::
+
+## Cartões de resumo
+
+![Cartões de resumo do orçamento.](imagens/03-visao-cartoes.png){#fig-cartoes}
+
+Os seis cartões (@fig-cartoes) resumem o que está filtrado:
+
+| Cartão | O que mostra |
+|---|---|
+| **Orçamento inicial** | O valor aprovado na lei orçamentária |
+| **Orçamento atualizado** | O inicial mais suplementações e menos reduções. O cartão informa o aumento sobre o inicial |
+| **Empenhado** | O valor reservado para despesas já contratadas, com o percentual sobre o orçamento atualizado |
+| **Pago** | O que já foi efetivamente pago, com o percentual sobre o orçamento atualizado |
+| **Congelado hoje** | O que está bloqueado neste momento (veja a nota abaixo) |
+| **Saldo de dotação** | O que ainda está disponível |
+
+Dentro de cada cartão o valor é aberto por tipo de despesa: **Atividades**, **Folha**, **Emendas** e **Emendas Rec.** (emendas recebidas).
+
+::: {.callout-note}
+## Como ler o "Congelado hoje"
+O congelamento é registrado a cada bloqueio e a cada liberação, e esses valores se acumulam durante o ano. Por isso o painel mostra três números: **Cong.** (soma de tudo o que foi congelado no ano), **Lib.** (soma de tudo o que foi liberado) e **Hoje**, que é a diferença entre os dois e representa o que continua bloqueado agora. O total "no ano" pode ser maior que o orçamento, porque o mesmo valor pode ser congelado e liberado várias vezes.
+:::
+
+## Temáticas e projetos/atividades
+
+![Seletor rápido de temáticas (políticas públicas).](imagens/04-visao-tematicas.png){#fig-tematicas}
+
+O seletor rápido (@fig-tematicas) tem dois botões:
+
+- **Temáticas:** agrupa vários projetos/atividades que tratam do mesmo assunto em uma **política pública**, como Mulheres, População em Situação de Rua ou Juventude. Um clique consolida os números da política inteira.
+- **Projetos / Atividades:** isola um único projeto/atividade (PA) para ver só os números dele.
+
+Quando há uma escolha ativa, aparece o selo **Filtro ativo** e o botão **Limpar temática** (ou **Limpar projeto**). O chip **Todas as temáticas** volta à visão geral.
+
+## Parâmetro de execução, visão dos dados e emendas
+
+![Parâmetro de execução, visão dos dados e blocos de emendas.](imagens/05-visao-parametros.png){#fig-parametros}
+
+Quatro blocos (@fig-parametros) controlam como os números são calculados e agrupados:
+
+**Parâmetro de Execução.** Define sobre qual valor os percentuais são calculados: **Orçamento inicial**, **Orçamento atualizado** ou **Ambos**. A escolha altera as colunas de percentual na tabela e nos cartões.
+
+**Visão dos Dados.** Define o agrupamento da tabela e dos gráficos: **Por política pública**, **Por projeto/atividade** ou **Por órgão**.
+
+**Emendas Parlamentares.** Resume as emendas que entraram no orçamento como projetos/atividades de código iniciado em 9. Mostra empenhado, pago e os percentuais. O botão **Todas as dotações** vira **Somente emendas** quando ativado, e **Resumo por órgão** abre uma tabela por órgão.
+
+**Emendas Recebidas.** Resume os recursos de emendas parlamentares efetivamente recebidos, contados por processo. Tem o botão para ver somente as recebidas e um resumo com os maiores beneficiários.
+
+## Tabela Detalhamento
+
+![Tabela de detalhamento da execução.](imagens/06-visao-detalhamento.png){#fig-detalhamento}
+
+A tabela **Detalhamento** (@fig-detalhamento) consolida a execução de acordo com os filtros. As colunas são:
+
+| Coluna | Significado |
+|---|---|
+| **Descrição** | O nome da política, do projeto/atividade ou do órgão, conforme a *Visão dos Dados* |
+| **Inicial** e **Atualizado** | Orçamento inicial e orçamento atualizado |
+| **Congelado no ano** | Soma de todos os congelamentos do ano |
+| **Liberado no ano** | Soma de todas as liberações do ano |
+| **Congelado hoje** | Congelado no ano menos liberado no ano |
+| **Empenhado** e **Pago** | Valores empenhados e pagos |
+| **Saldo dotação** | O que ainda está disponível |
+| **% s/ inicial** e **% s/ atualizado** | Percentual empenhado sobre o inicial e sobre o atualizado (aparecem conforme o *Parâmetro de Execução*) |
+
+A última linha traz o **Total**. Em cada linha, o botão **Isolar** concentra toda a tela naquele item.
+
+### Pesquisa isolada
+
+![Pesquisa isolada de uma política pública.](imagens/09-visao-pesquisa-isolada.png){#fig-isolada}
+
+Ao clicar em **Isolar**, aparece um banner (@fig-isolada) com o nome do item, o órgão e o orçamento atualizado, e todos os cartões e tabelas passam a mostrar só aquele recorte. Há três tipos de pesquisa isolada: de **projeto**, de **política pública** e de **fornecedor/credor**. Para sair, clique no botão do banner, como **Ver todas as políticas**.
+
+## Ação política × elemento de despesa
+
+![Execução por política e por elemento de despesa.](imagens/07-visao-por-elemento.png){#fig-elemento}
+
+Mais abaixo, a tabela **Ação política × elemento de despesa** (@fig-elemento) mostra o custo de cada política por elemento de despesa, como material de consumo ou serviços de terceiros.
+
+- Cada linha é uma política pública e pode ser aberta (clique na seta) para ver seus projetos/atividades e os elementos de despesa de cada um.
+- Em **Colunas** você escolhe quais colunas ficam visíveis: Inicial, Atualizado, Congelado no ano, Liberado no ano, Congelado hoje, Empenhado, Liquidado, Pago, Saldo dotação e os percentuais. A escolha fica salva no seu navegador.
+- Ao clicar em uma dotação, abrem-se os **empenhos** relacionados a ela. Quando não há empenhos no exercício, o painel informa isso.
+
+## Exportar relatório
+
+![Menu Exportar relatório.](imagens/08-visao-exportar.png){#fig-exportar}
+
+O botão laranja **Exportar relatório** (@fig-exportar) gera um arquivo com o que está na tela, respeitando os filtros. As opções são:
+
+- **PDF:** relatório para a alta administração.
+- **PDF por Órgão:** um relatório separado para cada órgão.
+- **CSV (planilha):** para abrir no Excel.
+- **JSON:** para uso por outros sistemas.
+
+Para relatórios mais personalizados, com escolha de colunas e gráficos, use a área **Relatórios** (veja o [capítulo 6](06-relatorios.qmd)).
+
+## Atualizar a base por planilha
+
+No fim da página há o botão **Importar Excel (.xlsx)**, que permite carregar manualmente uma planilha de execução, de empenhos ou de contratos. O painel mostra uma pré-visualização antes de salvar. Use apenas quando a atualização automática não estiver funcionando; no dia a dia, os dados se atualizam sozinhos (veja o [capítulo 8](08-dados-e-atualizacao.qmd)).

@@ -1,0 +1,13 @@
+figure img {
+  border: 1px solid #d0d7e2;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(15, 40, 80, 0.12);
+}
+figcaption {
+  font-size: 0.9rem;
+  color: #50586a;
+}
+.callout {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}

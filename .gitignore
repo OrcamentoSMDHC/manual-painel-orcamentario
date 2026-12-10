@@ -1,0 +1,10 @@
+# Ferramentas locais de captura (leem o banco de dados do painel): nunca publicar
+ferramentas/
+_site/
+.quarto/
+*_files/
+.DS_Store
+Thumbs.db
+
+/.quarto/
+**/*.quarto_ipynb

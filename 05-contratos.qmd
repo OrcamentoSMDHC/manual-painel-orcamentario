@@ -1,0 +1,78 @@
+# Cadastro de Contratos
+
+O **Cadastro de Contratos** guarda os contratos e termos de parceria da secretaria: vigência, valores, reajustes, aditamentos e a execução mensal. É onde as coordenações e a assessoria mantêm o controle do que vence e do quanto cada contrato custa.
+
+## A lista de contratos
+
+![Lista de contratos cadastrados.](imagens/16-cadastro-lista.png){#fig-cad-lista}
+
+Na tela (@fig-cad-lista):
+
+- O **contador** no cabeçalho mostra quantos contratos estão cadastrados.
+- A **busca** procura por fornecedor, número do processo, parte do objeto ou CNPJ.
+- **Coordenação** filtra por coordenação. O número entre parênteses é a quantidade de contratos de cada uma.
+- **Tipo de dotação** filtra pelo elemento de despesa, como 33903900 (outros serviços de terceiros, pessoa jurídica) ou 33503900 (contratação de entidades sem fins lucrativos).
+- **Por empresa** agrupa os contratos por fornecedor e processo. **Lista** mostra uma linha por dotação.
+- **Ordenar por atualização** coloca no topo os contratos atualizados há mais tempo, para facilitar a revisão. Clique de novo para voltar à ordem por valor.
+- **Expandir todos** e **Recolher** abrem e fecham todos os grupos.
+
+Cada empresa mostra o prazo de vigência (com uma cor: verde, quando há folga, e vermelho, quando está vencido ou perto de vencer), as coordenações envolvidas e o **valor assinado**.
+
+::: {.callout-note}
+## Como o valor do contrato é calculado
+O valor de um contrato é a **soma de todas as dotações e coordenações** relacionadas ao mesmo processo, número de contrato e fornecedor. Cada dotação mantém o seu valor individual.
+:::
+
+## Contratos por vencimento
+
+![Painel de contratos por vencimento.](imagens/17-cadastro-vencimentos.png){#fig-cad-venc}
+
+O botão **Vencimentos** (@fig-cad-venc) abre um painel lateral que ordena os contratos do mais urgente para o menos urgente. Os botões no topo filtram por situação:
+
+| Situação | Significado |
+|---|---|
+| **Vencidos** | Vigência já terminada |
+| **< 30 dias** | Vence em menos de 30 dias |
+| **30–90 dias** | Vence entre 30 e 90 dias |
+| **> 90 dias** | Vence daqui a mais de 90 dias |
+| **Sem data** | Contrato sem data de vigência cadastrada |
+
+Cada cartão mostra o número do contrato, o fornecedor, o processo SEI, o objeto, a coordenação e há quanto tempo venceu (ou quanto falta para vencer). Para fechar o painel, use o **X** no canto.
+
+## Cadastrar ou editar um contrato
+
+![Formulário de novo contrato.](imagens/18-cadastro-formulario.png){#fig-cad-form}
+
+1. Clique em **Novo contrato**. O formulário (@fig-cad-form) se abre abaixo dos filtros. Para editar um contrato existente, clique na linha dele e use **Editar contrato**.
+2. Preencha **Dados do contrato**: fornecedor, CNPJ, número do contrato, prazo em meses, mês de vigência, data de assinatura e data de vigência.
+3. Preencha a **identificação e classificação**: coordenação, dotação, projeto/atividade (PA) e elemento da despesa.
+4. Informe os **valores** e a **execução mensal**.
+5. Clique em **Cadastrar** (ou **Salvar alterações**, na edição). **Cancelar** fecha o formulário sem salvar.
+
+### Preencher por PDF (IA)
+
+Com o botão **Preencher por PDF (IA)**, você envia o PDF do termo de contrato e a inteligência artificial preenche os campos de identificação e de valores. **Revise sempre os campos antes de salvar**: a IA só sugere, e nada é gravado até você confirmar. Os aditamentos nunca são alterados pela IA.
+
+### Aditamentos, reajuste e histórico
+
+Dentro do formulário há seções para:
+
+- **Aditamentos registrados:** aditamento, apostilamento, acréscimo/supressão, rescisão e supressão, cada um com descrição, data, novo valor assinado, novo valor anual e observação.
+- **Reajuste e aditamentos:** mostra o reajuste no ano, o reajuste total, o novo valor contratual e o valor assinado atualizado. O reajuste passa a valer a partir do dia seguinte ao aniversário do contrato.
+- **Histórico do processo:** anotações com data e o andamento ou evento do processo.
+- **Objeto e observação:** a descrição do contrato.
+
+O botão **Relatório PDF** gera a memória de cálculo do contrato (aditamentos, prorrogações e reajuste), pronta para imprimir.
+
+## Exportar
+
+O botão **Exportar relatório** gera a lista de contratos que está na tela (respeitando os filtros) em **CSV** (planilha) ou **JSON**.
+
+## Excluir
+
+A exclusão de um contrato ou de uma dotação pede confirmação ("Esta ação não pode ser desfeita"). Confira o contrato antes de confirmar.
+
+::: {.callout-important}
+## Cuidado com dados pessoais
+O cadastro contém CNPJ, nomes de empresas e, em alguns casos, de pessoas físicas contratadas. Não compartilhe capturas de tela ou planilhas exportadas fora do ambiente da Prefeitura sem verificar se há dados pessoais.
+:::

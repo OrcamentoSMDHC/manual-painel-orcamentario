@@ -1,0 +1,52 @@
+# Primeiros passos
+
+Todas as telas do painel têm a mesma estrutura: um **cabeçalho** azul com o título e as informações dos dados, uma **barra de navegação** logo abaixo e o conteúdo da tela.
+
+## O cabeçalho
+
+![Cabeçalho da Visão Orçamentária, com a faixa de aviso e os filtros.](imagens/01-visao-topo.png){#fig-topo}
+
+No cabeçalho (@fig-topo) você encontra:
+
+- **O título da tela**, como "Painel Execução Orçamentária 2026".
+- **Selos de origem dos dados**, como "Dotação: …" e "Empenhos: …", que mostram de onde vêm os números e quando foram atualizados pela última vez.
+- **Extração**, a data da planilha de execução da Prefeitura que alimenta o painel.
+- **Recarregar**, que busca de novo os dados mais recentes.
+- **Exportar relatório**, na Visão Orçamentária, para gerar PDF, planilha ou JSON do que está na tela (veja o [capítulo 2](02-visao-orcamentaria.qmd)).
+
+## A barra de navegação
+
+A barra fica fixa no topo e leva às cinco áreas do painel:
+
+| Entrada | O que contém |
+|---|---|
+| **Visão Orçamentária** | Orçamento em primeira mão: cartões, filtros e tabelas |
+| **Consulta** | *Consulta Processo SEI* e *Consulta Fornecedores* |
+| **Emendas** | *Emendas ao Orçamento* e *Emendas Recebidas* |
+| **Cadastro de Contratos** | Contratos, vigências e reajustes |
+| **Relatórios** | *Execução Orçamentária* e *Fornecedores*, com exportação |
+
+Quando uma entrada tem uma seta ao lado do nome (Consulta, Emendas e Relatórios), clique nela para escolher entre as duas telas.
+
+## As faixas de aviso
+
+Logo abaixo da barra pode aparecer uma faixa colorida que informa a situação da atualização dos dados.
+
+- **Faixa azul:** a atualização automática está funcionando, mas a Prefeitura ainda não publicou uma extração nova de execução. É só um aviso. Os valores continuam corretos para a data indicada.
+- **Faixa amarela:** pede atenção. Pode indicar que a atualização automática falhou, ou que a Prefeitura está há vários dias sem publicar dados novos.
+
+Quando a atualização automática está funcionando e o atraso é da Prefeitura, a faixa traz o botão **Entendi**, que a fecha. Ela volta a aparecer apenas quando chegar uma extração nova e esta ficar desatualizada de novo. O capítulo [Dados e atualização](08-dados-e-atualizacao.qmd) explica cada situação.
+
+## O botão "Pergunte ao painel"
+
+No canto inferior direito de todas as telas há o botão **Pergunte ao painel**. Ele abre o assistente, no qual você faz perguntas em linguagem comum, por exemplo: "Quanto a CPM empenhou em 2026?". O [capítulo 7](07-assistente.qmd) mostra como usar.
+
+::: {.callout-tip}
+## Dica: mova o botão se ele atrapalhar
+
+O botão **Pergunte ao painel** e a barra **Exportar** (nos Relatórios) podem ser **arrastados** para qualquer lugar da tela. É útil no celular, quando eles cobrem uma informação. A posição escolhida fica salva no seu navegador.
+:::
+
+## Usando no celular
+
+O painel funciona em telas pequenas. Nelas, o botão do assistente aparece só com o ícone do balão, e as tabelas largas rolam para o lado. Para ler tabelas com muitas colunas, prefira o computador ou gire o celular.

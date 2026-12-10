@@ -1,0 +1,36 @@
+project:
+  type: book
+  output-dir: _site
+
+lang: pt-BR
+
+book:
+  title: "Manual do Painel de Execução Orçamentária"
+  subtitle: "SMDHC · FAASP · FUMCAD · FMID · FUMCAF"
+  author: "Assessoria Orçamentária · SMDHC"
+  date: "2026-12-10"
+  language: pt-BR
+  search: true
+  chapters:
+    - index.qmd
+    - 01-primeiros-passos.qmd
+    - 02-visao-orcamentaria.qmd
+    - 03-consultas.qmd
+    - 04-emendas.qmd
+    - 05-contratos.qmd
+    - 06-relatorios.qmd
+    - 07-assistente.qmd
+    - 08-dados-e-atualizacao.qmd
+    - 09-glossario.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    fig-cap-location: bottom
+    lightbox: false
+    date-format: "DD/MM/YYYY"
+    css: estilo.css
